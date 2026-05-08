@@ -33,7 +33,7 @@ gitdb==4.0.11
     # via
     #   -c requirements/../requirements.txt
     #   gitpython
-gitpython==3.1.43
+gitpython==3.1.49
     # via
     #   -c requirements/../requirements.txt
     #   streamlit
@@ -145,6 +145,8 @@ tornado==6.4.1
 typing-extensions==4.12.2
     # via
     #   -c requirements/../requirements.txt
+    #   gitpython
+    #   rich
     #   streamlit
 tzdata==2024.2
     # via pandas
@@ -157,7 +159,9 @@ urllib3==2.2.3
 validators==0.34.0
     # via streamlit
 watchdog==4.0.2
-    # via -r requirements/requirements-browser.in
+    # via
+    #   -r requirements/requirements-browser.in
+    #   streamlit
 zipp==3.20.2
     # via
     #   -c requirements/../requirements.txt
