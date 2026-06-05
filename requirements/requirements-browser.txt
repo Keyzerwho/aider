@@ -8,7 +8,7 @@ altair==4.2.2
     # via streamlit
 attrs==24.2.0
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   jsonschema
     #   referencing
 blinker==1.8.2
@@ -17,70 +17,69 @@ cachetools==5.5.0
     # via streamlit
 certifi==2024.8.30
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   requests
 charset-normalizer==3.4.0
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   requests
 click==8.1.7
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   streamlit
 entrypoints==0.4
     # via altair
 gitdb==4.0.11
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   gitpython
 gitpython==3.1.43
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   streamlit
 idna==3.10
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   requests
 importlib-metadata==7.2.1
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   streamlit
 jinja2==3.1.4
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   altair
     #   pydeck
 jsonschema==4.23.0
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   altair
 jsonschema-specifications==2024.10.1
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   jsonschema
 markdown-it-py==3.0.0
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   rich
 markupsafe==3.0.2
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   jinja2
 mdurl==0.1.2
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   markdown-it-py
 numpy==1.26.4
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   altair
     #   pandas
-    #   pyarrow
     #   pydeck
     #   streamlit
 packaging==24.1
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   streamlit
 pandas==2.2.3
     # via
@@ -88,17 +87,17 @@ pandas==2.2.3
     #   streamlit
 pillow==11.0.0
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   streamlit
 protobuf==3.20.3
     # via streamlit
-pyarrow==17.0.0
+pyarrow==23.0.1
     # via streamlit
 pydeck==0.9.1
     # via streamlit
 pygments==2.18.0
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   rich
 pympler==1.1
     # via streamlit
@@ -110,30 +109,30 @@ pytz==2024.2
     # via pandas
 referencing==0.35.1
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   jsonschema
     #   jsonschema-specifications
 requests==2.32.3
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   streamlit
 rich==13.9.3
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   streamlit
 rpds-py==0.20.0
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   jsonschema
     #   referencing
 six==1.16.0
     # via python-dateutil
 smmap==5.0.1
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   gitdb
 streamlit==1.22.0
-    # via -r requirements/requirements-browser.in
+    # via -r requirements-browser.in
 tenacity==8.5.0
     # via streamlit
 toml==0.10.2
@@ -144,7 +143,7 @@ tornado==6.4.1
     # via streamlit
 typing-extensions==4.12.2
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   streamlit
 tzdata==2024.2
     # via pandas
@@ -152,13 +151,15 @@ tzlocal==5.2
     # via streamlit
 urllib3==2.2.3
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   requests
 validators==0.34.0
     # via streamlit
 watchdog==4.0.2
-    # via -r requirements/requirements-browser.in
+    # via
+    #   -r requirements-browser.in
+    #   streamlit
 zipp==3.20.2
     # via
-    #   -c requirements/../requirements.txt
+    #   -c ../requirements.txt
     #   importlib-metadata
